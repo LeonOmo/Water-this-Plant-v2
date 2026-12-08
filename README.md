@@ -69,8 +69,10 @@ This is an upgrade the v1 of WtP - a simple project to monitor soil moisture lvl
 - Case Design
 https://cad.onshape.com/documents/1d40b63780d7c86f761a8abb/w/1eb81e265bd99f0ddb002a3f/e/59044aae10a250925d74491d?renderMode=0&uiState=6ada7ccf6d0bc2ecbc7e4ee0
 
-<img width="329" height="452" alt="Screenshot 2026-11-26 174809" src="https://github.com/user-attachments/assets/c67a20cd-ae38-4075-9fd7-a21247b25479" />
-<img width="674" height="475" alt="Screenshot 2026-11-26 183050" src="https://github.com/user-attachments/assets/dd43c039-8d03-44b0-a4b7-e2f3c4a68477" />
+<img width="573" height="507" alt="Screenshot 2026-12-08 203439" src="https://github.com/user-attachments/assets/870f3b9f-e8f1-48c5-ab6a-c14e8fd2d4f8" />
+<img width="499" height="392" alt="Screenshot 2026-12-08 203503" src="https://github.com/user-attachments/assets/259e72c8-6cc3-4dc4-b59a-b72ba4158457" />
+<img width="423" height="554" alt="Screenshot 2026-12-08 203528" src="https://github.com/user-attachments/assets/01021eb5-2ae9-467e-a04e-a779ec8a87c6" />
+
 
 ## Extras
 
